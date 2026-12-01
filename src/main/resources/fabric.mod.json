@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "liveevent",
+	"version": "${version}",
+	"name": "Live Event",
+	"description": "Created by zPright\nPrivate Mod - Special Event",
+	"authors": ["zPright"],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/liveevent/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["de.zpright.liveevent.LiveEventClient"],
+		"modmenu": ["de.zpright.liveevent.LiveEventModMenu"]
+	},
+	"suggests": { "modmenu": "*" },
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
